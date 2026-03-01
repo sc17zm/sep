@@ -19,7 +19,7 @@ bkcharts==0.2
 blaze==0.11.3
 bleach==2.1.4
 blinker==1.4
-bokeh==0.13.0
+bokeh==3.8.2
 boto==2.49.0
 Bottleneck==1.2.1
 certifi==2018.8.24
